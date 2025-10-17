@@ -1,0 +1,559 @@
+skeleton.png
+	size: 2264, 2264
+	filter: Linear, Linear
+	pma: true
+	scale: 0.5
+color/ colorant_2
+	bounds: 620, 1207, 62, 79
+color/ colorant_3
+	bounds: 815, 1124, 62, 79
+color/ colorant_4
+	bounds: 2200, 989, 62, 79
+color/colorant_1
+	bounds: 2200, 908, 62, 79
+color/colorant_10
+	bounds: 2200, 747, 62, 78
+color/colorant_11
+	bounds: 2200, 667, 62, 78
+color/colorant_12
+	bounds: 2080, 108, 62, 78
+	rotate: 90
+color/colorant_5
+	bounds: 2200, 827, 62, 79
+color/colorant_6
+	bounds: 2078, 44, 62, 78
+	rotate: 90
+color/colorant_7
+	bounds: 2197, 1219, 62, 78
+color/colorant_8
+	bounds: 2164, 115, 62, 78
+	rotate: 90
+color/colorant_9
+	bounds: 2160, 51, 62, 78
+	rotate: 90
+color1/pour_colorant_1_1
+	bounds: 2, 1768, 20, 494
+	offsets: 0, 1, 20, 495
+color1/pour_colorant_1_2
+	bounds: 46, 1794, 20, 468
+	offsets: 0, 1, 20, 469
+color1/pour_colorant_1_3
+	bounds: 112, 1830, 20, 432
+	offsets: 0, 1, 20, 433
+color1/pour_colorant_1_4
+	bounds: 134, 555, 20, 405
+	offsets: 0, 1, 20, 406
+color2/pour_colorant_2_1
+	bounds: 2, 1272, 20, 494
+	offsets: 0, 1, 20, 495
+color2/pour_colorant_2_2
+	bounds: 2, 306, 20, 468
+	offsets: 0, 1, 20, 469
+color2/pour_colorant_2_3
+	bounds: 68, 420, 20, 432
+	offsets: 0, 1, 20, 433
+color2/pour_colorant_2_4
+	bounds: 156, 989, 20, 405
+	offsets: 0, 1, 20, 406
+color3/pour_colorant_3_1
+	bounds: 24, 1768, 20, 494
+	offsets: 0, 1, 20, 495
+color3/pour_colorant_3_2
+	bounds: 24, 802, 20, 468
+	offsets: 0, 1, 20, 469
+color3/pour_colorant_3_3
+	bounds: 90, 890, 20, 432
+	offsets: 0, 1, 20, 433
+color3/pour_colorant_3_4
+	bounds: 427, 2242, 20, 405
+	offsets: 0, 1, 20, 406
+	rotate: 90
+color4/pour_colorant_4_1
+	bounds: 2, 776, 20, 494
+	offsets: 0, 1, 20, 495
+color4/pour_colorant_4_2
+	bounds: 46, 1324, 20, 468
+	offsets: 0, 1, 20, 469
+color4/pour_colorant_4_3
+	bounds: 112, 1396, 20, 432
+	offsets: 0, 1, 20, 433
+color4/pour_colorant_4_4
+	bounds: 178, 1495, 20, 405
+	offsets: 0, 1, 20, 406
+color5/pour_colorant_5_1
+	bounds: 24, 1272, 20, 494
+	offsets: 0, 1, 20, 495
+color5/pour_colorant_5_2
+	bounds: 68, 1794, 20, 468
+	offsets: 0, 1, 20, 469
+color5/pour_colorant_5_3
+	bounds: 134, 1830, 20, 432
+	offsets: 0, 1, 20, 433
+color5/pour_colorant_5_4
+	bounds: 156, 582, 20, 405
+	offsets: 0, 1, 20, 406
+colorant_1
+	bounds: 2, 4, 82, 95
+colorant_10/pour_colorant_10_1
+	bounds: 427, 2220, 20, 405
+	offsets: 0, 1, 20, 406
+	rotate: 90
+colorant_10/pour_colorant_10_2
+	bounds: 90, 456, 20, 432
+	offsets: 0, 1, 20, 433
+colorant_10/pour_colorant_10_3
+	bounds: 24, 332, 20, 468
+	offsets: 0, 1, 20, 469
+colorant_11/pour_colorant_11_1
+	bounds: 834, 2242, 20, 405
+	offsets: 0, 1, 20, 406
+	rotate: 90
+colorant_11/pour_colorant_11_2
+	bounds: 112, 962, 20, 432
+	offsets: 0, 1, 20, 433
+colorant_11/pour_colorant_11_3
+	bounds: 46, 854, 20, 468
+	offsets: 0, 1, 20, 469
+colorant_12/pour_colorant_12_1
+	bounds: 178, 1088, 20, 405
+	offsets: 0, 1, 20, 406
+colorant_12/pour_colorant_12_2
+	bounds: 134, 1396, 20, 432
+	offsets: 0, 1, 20, 433
+colorant_12/pour_colorant_12_3
+	bounds: 68, 1324, 20, 468
+	offsets: 0, 1, 20, 469
+colorant_2
+	bounds: 1076, 1346, 82, 95
+colorant_3
+	bounds: 1459, 35, 82, 95
+	rotate: 90
+colorant_4
+	bounds: 1556, 35, 82, 95
+	rotate: 90
+colorant_5
+	bounds: 2116, 683, 82, 95
+colorant_6/pour_colorant_6_1
+	bounds: 200, 1495, 20, 405
+	offsets: 0, 1, 20, 406
+colorant_6/pour_colorant_6_2
+	bounds: 156, 1830, 20, 432
+	offsets: 0, 1, 20, 433
+colorant_6/pour_colorant_6_3
+	bounds: 90, 1794, 20, 468
+	offsets: 0, 1, 20, 469
+colorant_7/pour_colorant_7_1
+	bounds: 427, 2198, 20, 405
+	offsets: 0, 1, 20, 406
+	rotate: 90
+colorant_7/pour_colorant_7_2
+	bounds: 112, 528, 20, 432
+	offsets: 0, 1, 20, 433
+colorant_7/pour_colorant_7_3
+	bounds: 46, 384, 20, 468
+	offsets: 0, 1, 20, 469
+colorant_8/pour_colorant_8_1
+	bounds: 834, 2220, 20, 405
+	offsets: 0, 1, 20, 406
+	rotate: 90
+colorant_8/pour_colorant_8_2
+	bounds: 134, 962, 20, 432
+	offsets: 0, 1, 20, 433
+colorant_8/pour_colorant_8_3
+	bounds: 68, 854, 20, 468
+	offsets: 0, 1, 20, 469
+colorant_9/pour_colorant_9_1
+	bounds: 1241, 2242, 20, 405
+	offsets: 0, 1, 20, 406
+	rotate: 90
+colorant_9/pour_colorant_9_2
+	bounds: 156, 1396, 20, 432
+	offsets: 0, 1, 20, 433
+colorant_9/pour_colorant_9_3
+	bounds: 90, 1324, 20, 468
+	offsets: 0, 1, 20, 469
+mold1-base
+	bounds: 222, 1478, 233, 178
+mold1-black-up
+	bounds: 582, 371, 188, 124
+	rotate: 90
+mold1-black-up-water
+	bounds: 435, 1288, 188, 124
+	rotate: 90
+mold1-blue-up
+	bounds: 1311, 149, 188, 124
+mold1-blue-up-water
+	bounds: 2115, 275, 188, 124
+	rotate: 90
+mold1-cyan-up
+	bounds: 131, 293, 188, 124
+mold1-cyan-up-water
+	bounds: 134, 419, 188, 124
+mold1-galaxy-up
+	bounds: 131, 41, 188, 124
+mold1-galaxy-up-water
+	bounds: 131, 167, 188, 124
+mold1-green-up
+	bounds: 321, 39, 188, 124
+	rotate: 90
+mold1-green-up-water
+	bounds: 321, 229, 188, 124
+	rotate: 90
+mold1-line
+	bounds: 200, 1298, 233, 178
+mold1-milk-up
+	bounds: 447, 48, 188, 124
+	rotate: 90
+mold1-milk-up-water
+	bounds: 447, 238, 188, 124
+	rotate: 90
+mold1-orange-up
+	bounds: 699, 180, 188, 124
+	rotate: 90
+mold1-orange-up-water
+	bounds: 573, 181, 188, 124
+	rotate: 90
+mold1-pink-up
+	bounds: 763, 54, 188, 124
+mold1-pink-up-water
+	bounds: 573, 54, 188, 124
+mold1-purple-up
+	bounds: 1079, 25, 188, 124
+mold1-purple-up-water
+	bounds: 953, 28, 188, 124
+	rotate: 90
+mold1-rainbow-up
+	bounds: 1708, 353, 188, 124
+mold1-rainbow-up-water
+	bounds: 1269, 23, 188, 124
+mold1-red-up
+	bounds: 1696, 101, 188, 124
+mold1-red-up-water
+	bounds: 1700, 227, 188, 124
+mold1-yellow-up
+	bounds: 1890, 142, 188, 124
+mold1-yellow-up-water
+	bounds: 1898, 268, 188, 124
+mold2-base
+	bounds: 200, 1113, 227, 183
+mold2-black-up
+	bounds: 1509, 2100, 189, 140
+mold2-black-up-water
+	bounds: 1109, 2078, 189, 140
+mold2-blue-up
+	bounds: 1327, 1700, 189, 140
+	rotate: 90
+mold2-blue-up-water
+	bounds: 2118, 2073, 189, 140
+	rotate: 90
+mold2-cyan-up
+	bounds: 409, 971, 189, 140
+mold2-cyan-up-water
+	bounds: 1321, 1509, 189, 140
+	rotate: 90
+mold2-galaxy-up
+	bounds: 1321, 1318, 189, 140
+	rotate: 90
+mold2-galaxy-up-water
+	bounds: 1179, 1327, 189, 140
+	rotate: 90
+mold2-green-up
+	bounds: 694, 1347, 189, 140
+mold2-green-up-water
+	bounds: 429, 1146, 189, 140
+mold2-line
+	bounds: 457, 1483, 227, 182
+mold2-milk-up
+	bounds: 885, 1301, 189, 140
+mold2-milk-up-water
+	bounds: 694, 1205, 189, 140
+mold2-orange-up
+	bounds: 1076, 1185, 189, 140
+mold2-orange-up-water
+	bounds: 885, 1159, 189, 140
+mold2-pink-up
+	bounds: 1777, 1077, 189, 140
+mold2-pink-up-water
+	bounds: 1271, 1043, 189, 140
+mold2-purple-up
+	bounds: 645, 703, 189, 140
+	rotate: 90
+mold2-purple-up-water
+	bounds: 645, 894, 189, 140
+	rotate: 90
+mold2-rainbow-up
+	bounds: 708, 370, 189, 140
+	rotate: 90
+mold2-rainbow-up-water
+	bounds: 645, 561, 189, 140
+mold2-red-up
+	bounds: 907, 968, 189, 140
+	rotate: 90
+mold2-red-up-water
+	bounds: 787, 748, 189, 140
+mold2-yellow-up
+	bounds: 850, 415, 189, 140
+	rotate: 90
+mold2-yellow-up-water
+	bounds: 836, 606, 189, 140
+mold3-base
+	bounds: 427, 1842, 243, 173
+mold3-black-up
+	bounds: 648, 1698, 207, 140
+mold3-black-up-water
+	bounds: 900, 2078, 207, 140
+mold3-blue-up
+	bounds: 901, 1869, 207, 140
+	rotate: 90
+mold3-blue-up-water
+	bounds: 686, 1489, 207, 140
+	rotate: 90
+mold3-cyan-up
+	bounds: 1300, 2100, 207, 140
+mold3-cyan-up-water
+	bounds: 1043, 1869, 207, 140
+	rotate: 90
+mold3-galaxy-up
+	bounds: 1327, 1891, 207, 140
+	rotate: 90
+mold3-galaxy-up-water
+	bounds: 1185, 1869, 207, 140
+	rotate: 90
+mold3-green-up
+	bounds: 1700, 2122, 207, 140
+mold3-green-up-water
+	bounds: 1469, 1958, 207, 140
+mold3-line
+	bounds: 403, 1667, 243, 173
+mold3-milk-up
+	bounds: 1469, 1816, 207, 140
+mold3-milk-up-water
+	bounds: 1909, 2122, 207, 140
+mold3-orange-up
+	bounds: 901, 1727, 207, 140
+mold3-orange-up-water
+	bounds: 1469, 1674, 207, 140
+mold3-pink-up
+	bounds: 828, 1489, 207, 140
+	rotate: 90
+mold3-pink-up-water
+	bounds: 1110, 1727, 207, 140
+mold3-purple-up
+	bounds: 970, 1443, 207, 140
+mold3-purple-up-water
+	bounds: 970, 1585, 207, 140
+mold3-rainbow-up
+	bounds: 1463, 1532, 207, 140
+mold3-rainbow-up-water
+	bounds: 1179, 1518, 207, 140
+	rotate: 90
+mold3-red-up
+	bounds: 178, 829, 207, 140
+mold3-red-up-water
+	bounds: 200, 971, 207, 140
+mold3-yellow-up
+	bounds: 178, 545, 207, 140
+mold3-yellow-up-water
+	bounds: 178, 687, 207, 140
+mold4-base
+	bounds: 671, 2019, 227, 177
+mold4-black-up
+	bounds: 387, 428, 193, 131
+	offsets: 5, 0, 202, 131
+mold4-black-up-water
+	bounds: 2002, 1166, 193, 131
+	offsets: 5, 0, 202, 131
+mold4-blue-up-water
+	bounds: 992, 412, 192, 131
+	rotate: 90
+mold4-blue-up
+	bounds: 992, 412, 192, 131
+	rotate: 90
+mold4-cyan-up
+	bounds: 1027, 618, 192, 131
+	rotate: 90
+mold4-cyan-up-water
+	bounds: 978, 812, 192, 131
+mold4-galaxy-up
+	bounds: 1160, 537, 192, 131
+mold4-galaxy-up-water
+	bounds: 1160, 670, 192, 131
+mold4-green-up
+	bounds: 1354, 661, 192, 131
+mold4-green-up-water
+	bounds: 1125, 404, 192, 131
+mold4-line
+	bounds: 672, 1840, 227, 177
+mold4-milk-up
+	bounds: 1319, 395, 192, 131
+mold4-milk-up-water
+	bounds: 1354, 528, 192, 131
+mold4-orange-up
+	bounds: 1267, 1185, 193, 131
+	offsets: 5, 0, 202, 131
+mold4-orange-up-water
+	bounds: 561, 1288, 193, 131
+	offsets: 5, 0, 202, 131
+	rotate: 90
+mold4-pink-up
+	bounds: 1962, 913, 192, 131
+mold4-pink-up-water
+	bounds: 1829, 883, 192, 131
+	rotate: 90
+mold4-purple-up
+	bounds: 1788, 689, 192, 131
+	rotate: 90
+mold4-purple-up-water
+	bounds: 1962, 780, 192, 131
+mold4-rainbow-up
+	bounds: 1921, 527, 192, 131
+mold4-rainbow-up-water
+	bounds: 1788, 495, 192, 131
+	rotate: 90
+mold4-red-up
+	bounds: 850, 221, 192, 131
+	rotate: 90
+mold4-red-up-water
+	bounds: 1921, 394, 192, 131
+mold4-yellow-up
+	bounds: 1116, 271, 192, 131
+mold4-yellow-up-water
+	bounds: 983, 218, 192, 131
+	rotate: 90
+mold5-base
+	bounds: 178, 2083, 247, 179
+mold5-black-up
+	bounds: 1076, 1065, 193, 118
+mold5-black-up-water
+	bounds: 1462, 1154, 193, 118
+mold5-blue-up
+	bounds: 1657, 1079, 193, 118
+	rotate: 90
+mold5-blue-up-water
+	bounds: 1462, 1034, 193, 118
+mold5-cyan-up
+	bounds: 620, 1085, 193, 118
+mold5-cyan-up-water
+	bounds: 1968, 1046, 193, 118
+mold5-galaxy-up
+	bounds: 1049, 945, 193, 118
+mold5-galaxy-up-water
+	bounds: 787, 890, 193, 118
+	rotate: 90
+mold5-green-up
+	bounds: 1439, 914, 193, 118
+mold5-green-up-water
+	bounds: 1244, 923, 193, 118
+mold5-line
+	bounds: 178, 1902, 247, 179
+mold5-milk-up
+	bounds: 1367, 794, 193, 118
+mold5-milk-up-water
+	bounds: 1172, 803, 193, 118
+mold5-orange-up
+	bounds: 1548, 599, 193, 118
+	rotate: 90
+mold5-orange-water
+	bounds: 1562, 794, 193, 118
+mold5-pink-up
+	bounds: 1548, 479, 193, 118
+mold5-pink-up-water
+	bounds: 1668, 599, 193, 118
+	rotate: 90
+mold5-purple-up
+	bounds: 1513, 359, 193, 118
+mold5-purple-up-water
+	bounds: 1634, 914, 193, 118
+mold5-rainbow-up
+	bounds: 2115, 465, 193, 118
+	rotate: 90
+mold5-rainbow-up-water
+	bounds: 1921, 660, 193, 118
+mold5-red-up
+	bounds: 1505, 239, 193, 118
+mold5-red-up-water
+	bounds: 1310, 275, 193, 118
+mold5-yellow-up
+	bounds: 1501, 119, 193, 118
+mold5-yellow-up-water
+	bounds: 1116, 151, 193, 118
+mold6-base
+	bounds: 222, 1658, 242, 179
+	rotate: 90
+mold6-black-up
+	bounds: 2, 101, 203, 127
+	rotate: 90
+mold6-black-up-water
+	bounds: 1463, 1403, 203, 127
+mold6-blue-up
+	bounds: 1678, 1690, 203, 127
+	rotate: 90
+mold6-blue-up-water
+	bounds: 1678, 1895, 203, 127
+	rotate: 90
+mold6-cyan-up
+	bounds: 1807, 1864, 203, 127
+mold6-cyan-up-water
+	bounds: 1807, 1993, 203, 127
+mold6-galaxy-up
+	bounds: 1807, 1606, 203, 127
+mold6-galaxy-up-water
+	bounds: 1807, 1735, 203, 127
+mold6-green-up
+	bounds: 1807, 1477, 203, 127
+mold6-green-up-water
+	bounds: 1678, 1485, 203, 127
+	rotate: 90
+mold6-line
+	bounds: 427, 2017, 242, 179
+mold6-milk-up
+	bounds: 2012, 1815, 203, 127
+mold6-milk-up-water
+	bounds: 2012, 1944, 203, 127
+mold6-orange-up
+	bounds: 2012, 1557, 203, 127
+mold6-orange-up-water
+	bounds: 2012, 1686, 203, 127
+mold6-pink-up
+	bounds: 387, 766, 203, 127
+	rotate: 90
+mold6-pink-up-water
+	bounds: 2012, 1428, 203, 127
+mold6-purple-up
+	bounds: 516, 766, 203, 127
+	rotate: 90
+mold6-purple-up-water
+	bounds: 387, 561, 203, 127
+	rotate: 90
+mold6-rainbow-up
+	bounds: 1463, 1274, 203, 127
+mold6-rainbow-up-water
+	bounds: 516, 561, 203, 127
+	rotate: 90
+mold6-red-up
+	bounds: 1797, 1348, 203, 127
+mold6-red-up-water
+	bounds: 1668, 1280, 203, 127
+	rotate: 90
+mold6-yellow-up
+	bounds: 1797, 1219, 203, 127
+mold6-yellow-up-water
+	bounds: 2002, 1299, 203, 127
+open-colorant_10
+	bounds: 1886, 58, 82, 94
+	rotate: 90
+open-colorant_11
+	bounds: 1982, 58, 82, 94
+	rotate: 90
+open-colorant_12
+	bounds: 2163, 1070, 82, 94
+open-colorant_6
+	bounds: 1653, 17, 82, 94
+	rotate: 90
+open-colorant_7
+	bounds: 1749, 17, 82, 94
+	rotate: 90
+open-colorant_8
+	bounds: 2080, 172, 82, 94
+open-colorant_9
+	bounds: 2164, 179, 82, 94

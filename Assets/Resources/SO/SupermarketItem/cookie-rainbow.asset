@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: cookie-rainbow
+  m_EditorClassIdentifier: 
+  Emotion: 2
+  EatSound: 6
+  Steps:
+  - {fileID: 21300000, guid: 4fec25cbd34c32b4a9a5426e587561c3, type: 3}
+  - {fileID: 21300000, guid: dc57e64fcc3e9134ca5973d929dd6757, type: 3}
+  - {fileID: 21300000, guid: 1cd811556adf8c541b81b0af85b64ac9, type: 3}
+  - {fileID: 21300000, guid: 0eb5edf51a1dccb4083e784c884dc1cd, type: 3}
+  - {fileID: 21300000, guid: f2f212c7567a05848b6929c0e3a1d675, type: 3}
+  - {fileID: 21300000, guid: 7c5e34b16f0651e4eaea871925738e7b, type: 3}
+  - {fileID: 21300000, guid: b4c99bcc7ffeac547b640b550938d88a, type: 3}
+  - {fileID: 21300000, guid: 071dc1ad4d857db4ab73897c9a8cfd77, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: 5a73e8cc5f70639498c758233b605539, type: 3}
+  Tool: {fileID: 0}
+  Price: 500
+  BonusPercent: 20

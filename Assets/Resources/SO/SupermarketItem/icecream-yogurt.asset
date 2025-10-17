@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: icecream-yogurt
+  m_EditorClassIdentifier: 
+  Emotion: 5
+  EatSound: 7
+  Steps:
+  - {fileID: 21300000, guid: ff22d914ac93a18418e9c24a796d3f1a, type: 3}
+  - {fileID: 21300000, guid: 67a52b05147d6a041a8837f1e5449c76, type: 3}
+  - {fileID: 21300000, guid: b20226074ebd73b459bfb843af6ea5b4, type: 3}
+  - {fileID: 21300000, guid: 6769eab26f09811409385aa16c939256, type: 3}
+  - {fileID: 21300000, guid: a8a5630ec507b3447b8753931ddc60c3, type: 3}
+  - {fileID: 21300000, guid: 1cc00acfb6cff7d44850f905edec4bf1, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: da21b1ea24ddc794fa850be51b5a2f7b, type: 3}
+  Tool: {fileID: 21300000, guid: defc2b2e9f7e1dc4f89e98601208e453, type: 3}
+  Price: 150
+  BonusPercent: 10

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: ball-corn
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 3
+  Steps:
+  - {fileID: 21300000, guid: ea31512b1f9c64a418576bf10bc92976, type: 3}
+  - {fileID: 21300000, guid: 0b5515b101e7c3f4791abdb12164c674, type: 3}
+  - {fileID: 21300000, guid: 28419e3800e9c7d44934eb2166f66556, type: 3}
+  - {fileID: 21300000, guid: 9f5a19292496db24591bca1867e42c2c, type: 3}
+  - {fileID: 21300000, guid: dfff2c0c142f63a4fa2c9dbba6c418c5, type: 3}
+  - {fileID: 21300000, guid: 9d9df0becb6773346a5b0124261408b3, type: 3}
+  - {fileID: 21300000, guid: db434e548935dcf4eaee8c40ee63bf03, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: 2f03bb624551bb84f97f0276ac74d004, type: 3}
+  Tool: {fileID: 0}
+  Price: 600
+  BonusPercent: 20

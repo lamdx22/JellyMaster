@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: gimbab-egg
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 4
+  Steps:
+  - {fileID: 21300000, guid: 8111847ddd6edc34d973cfd991aec329, type: 3}
+  - {fileID: 21300000, guid: fdda922a17964c44e81be25adad520f4, type: 3}
+  - {fileID: 21300000, guid: c801bbe6d4f74fc4480928679400e0dd, type: 3}
+  - {fileID: 21300000, guid: 74dcec3f798a65f45aa0831e95ff69cc, type: 3}
+  - {fileID: 21300000, guid: 6f0519d371493fe419ee4a53a927116d, type: 3}
+  - {fileID: 21300000, guid: 9da4be50162d8be4c8ca627184b47309, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: b0e0fc2dd032dd24281a33b4786bced1, type: 3}
+  Tool: {fileID: 0}
+  Price: 250
+  BonusPercent: 15

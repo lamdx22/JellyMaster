@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03cc5aca113a52444982d83576b5ac22, type: 3}
+  m_Name: CharacterSound
+  m_EditorClassIdentifier: 
+  EatSounds:
+  - soundType: 1
+    audioClip: {fileID: 8300000, guid: b5cfd69075e25ce4586d37ecb38ef145, type: 3}
+  - soundType: 2
+    audioClip: {fileID: 8300000, guid: 5fb30f3e3e0ac8c43b5d8b95d5beca5f, type: 3}
+  - soundType: 3
+    audioClip: {fileID: 8300000, guid: 600712d1e2b610c4f9e187ac63ca73bd, type: 3}
+  - soundType: 4
+    audioClip: {fileID: 8300000, guid: 594f78906d199194e94523d6189add2e, type: 3}
+  - soundType: 5
+    audioClip: {fileID: 8300000, guid: 06dcfd02e68274744b1eb2effd595071, type: 3}
+  - soundType: 6
+    audioClip: {fileID: 8300000, guid: 3476a8581f603d2449d1889ea0a989b0, type: 3}
+  - soundType: 7
+    audioClip: {fileID: 8300000, guid: bdbf3cc8ac1662b4f8aee77206e53656, type: 3}
+  - soundType: 8
+    audioClip: {fileID: 8300000, guid: 8988b20f41182bd4daadff15792ed182, type: 3}
+  EmotionSounds:
+  - emotionType: 1
+    audioClip: {fileID: 8300000, guid: a1f887decba04ce448c67d61ebd91c32, type: 3}
+  - emotionType: 2
+    audioClip: {fileID: 8300000, guid: ca5e90bbea8f9484ab08a13676909b63, type: 3}
+  - emotionType: 3
+    audioClip: {fileID: 8300000, guid: 730577864c3757341bc7350cb3b9f1d0, type: 3}
+  - emotionType: 4
+    audioClip: {fileID: 8300000, guid: 23e3bc23e6d348749a2df663e567016e, type: 3}
+  - emotionType: 5
+    audioClip: {fileID: 8300000, guid: cca27e34e43921f4f90381158f0a9398, type: 3}

@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c92952475c933642b0622a42b2ab2f5, type: 3}
+  m_Name: EngCmt
+  m_EditorClassIdentifier: 
+  Texts:
+  - Oh my god, it looks so delicious! (emoji) (emoji)
+  - I feel like I'm eating with you!!!
+  - Can you make more ASMR videos?(emoji)
+  - What food do you like to eat the most?
+  - I will cheer for you! (emoji) (emoji) (emoji)
+  - Try your best! I believe you will eat it all!
+  - I've been your fan for a long time!
+  - Oh my god, that dish looks so delicious!
+  - What does this taste like? (emoji)
+  - Mlem mlem!!! (emoji) (emoji)
+  - Wishing you a delicious meal! (emoji)
+  - New views! (emoji) (emoji)
+  - You eat too much! (emoji)
+  - So awesome! (emoji)(emoji)
+  - I'm so hungry! (emoji)
+  - This dish looks so appealing! (emoji)
+  - I've been craving this dish since yesterday!
+  - The shooting angle is so beautiful!
+  - The sound is so crispy! (emoji)
+  - The sound is so pleasing to the ears!
+  - I crave that too!  (emoji) (emoji)
+  - Can you make more dishes? (emoji)
+  - Yummy yummy! (emoji)(emoji)(emoji)
+  - LOL ><
+  - Woww!!! (emoji) (emoji)
+  - This is heaven on a plate!
+  - Keep going, you're killing it!
+  - You're such a good eater! (emoji)
+  - I love watching you eat!  (emoji)
+  - Can you share the recipe?
+  - What should I try next? (emoji)
+  - Let's be friends! (emoji)
+  - I'm new here, but I'm already hooked!
+  - I'm so glad I found your channel!
+  - This is making me so hungry!
+  - I could eat this every day!
+  - This is food heaven! (emoji) (emoji)
+  - I could eat this all day, every day!
+  - I'm so jealous of your appetite!
+  - My stomach is growling! (emoji) (emoji)
+  - This is my new favorite comfort food.
+  - I'm going to need a nap after this!
+  - I'm drooling! (emoji) (emoji)
+  - The way you eat is so ASMR!
+  - Have you ever tried mukbang before?
+  - I think I'm in food coma! (emoji)
+  - This is the best mukbang ever!
+  - I'm going to start a diet tomorrow... maybe.
+  - I need to find this restaurant right now!
+  - You're making me hungry!
+  - I can't stop watching! (emoji)
+  - I love the way you chew! (emoji)
+  - Let's start a food challenge!  (emoji)
+  - What other foods should I try?
+  - What's the secret ingredient?
+  - I'm going to need a bigger plate!
+  - Let's start a food club! (emoji)
+  - The background music is so relaxing!
+  - This is so visually appealing! (emoji)
+  - The sizzle is so satisfying! (emoji)
+  - This tastes like a dream! (emoji) (emoji)
+  - It's so flavorful! (emoji) (emoji) (emoji)
+  - The spices are perfect! (emoji)
+  - This is the perfect balance of sweet and savory.
+  - I can taste this through the screen!
+  - You're the best part of my day!
+  - Let's all go eat together someday!
+  - I hope you make more mukbangs soon!
+  - This reminds me of my childhood.
+  - I've never had anything like this before.
+  - This is the perfect food for a rainy day!
+  - I'm going to try making this myself!
+  - This is my new favorite comfort food!
+  - That's a huge portion! (emoji)
+  - How do you finish all of that?
+  - I could never eat that much!
+  - I'm impressed! (emoji) (emoji)
+  - Interesting!!! (emoji)
+  - How do you eat so fast?
+  - I'm impressed by your eating speed!
+  - That's a lot of food! (emoji) (emoji)
+  - I could never finish that much!
+  - You're a eating machine! (emoji)
+  - This is the best mukbang community ever!
+  - Let's all become food critics!
+  - I'm so glad I found this community!
+  - Thanks for making me laugh!
+  - You're an inspiration! (emoji)
+  - Let's create a mukbang challenge!
+  - Who wants to join me for a virtual food tour?
+  - What's your favorite mukbang memory?
+  - Let's support each other's mukbang journeys!
+  - I love this community! (emoji)
+  - Yayyyy!!! (emoji) (emoji)
+  - This is pure bliss! (emoji)
+  - I'm so satisfied watching you eat!
+  - This is my new favorite food channel!
+  - Your mukbangs are so relaxing!
+  - This is the best way to spend my lunch break!
+  - Nahhhhhh! ^^~

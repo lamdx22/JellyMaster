@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: soda-strawberry
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 5
+  Steps:
+  - {fileID: 21300000, guid: 800cf7acf968df54688c9bd2bf7453dc, type: 3}
+  - {fileID: 21300000, guid: 3946bf44225696a43a1f949f0d52be51, type: 3}
+  - {fileID: 21300000, guid: 42bf3fd102682f44a8d1b4f53e969bb9, type: 3}
+  SpoonfulOfFood: {fileID: 0}
+  Tool: {fileID: 0}
+  Price: 150
+  BonusPercent: 15

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: icecream-rainbow
+  m_EditorClassIdentifier: 
+  Emotion: 2
+  EatSound: 7
+  Steps:
+  - {fileID: 21300000, guid: ec4ffbe0fe3750a47b6612c70ca1a13a, type: 3}
+  - {fileID: 21300000, guid: b93a269b81de73745b24a85c01c9eff9, type: 3}
+  - {fileID: 21300000, guid: e326b219c44396d4e912d1348355cf0f, type: 3}
+  - {fileID: 21300000, guid: 8694b881bc207cb43991c951abaa63dd, type: 3}
+  - {fileID: 21300000, guid: e3451ea60fc41f441a6dbf6a98a608f5, type: 3}
+  SpoonfulOfFood: {fileID: 0}
+  Tool: {fileID: 0}
+  Price: 300
+  BonusPercent: 15

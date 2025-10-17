@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: mushroom-beef-roll
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 4
+  Steps:
+  - {fileID: 21300000, guid: 8c038237c91348b449b24fd5c91f7bc7, type: 3}
+  - {fileID: 21300000, guid: 3b1fbfd8ded74624a8f292e3d293a260, type: 3}
+  - {fileID: 21300000, guid: 3a64891dec3533f44ac4534c60923b3a, type: 3}
+  - {fileID: 21300000, guid: 02040bad54454a84a9e06f4b67bad1c1, type: 3}
+  - {fileID: 21300000, guid: 0db3e763e4637e34c9ed4218d47904ed, type: 3}
+  - {fileID: 21300000, guid: 7e3abca2c19e673418818b94d9c2d72f, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: f53460f7396069b4189ad7b4f3253df0, type: 3}
+  Tool: {fileID: 0}
+  Price: 500
+  BonusPercent: 20

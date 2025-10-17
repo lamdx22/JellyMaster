@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: kimchi-soup
+  m_EditorClassIdentifier: 
+  Emotion: 1
+  EatSound: 4
+  Steps:
+  - {fileID: 21300000, guid: 9cd65f2101f7a9848906798c3c8c785f, type: 3}
+  - {fileID: 21300000, guid: eb0055f4aac9c9b4db4617976774e20e, type: 3}
+  - {fileID: 21300000, guid: 064298af4efb22945845835cf8675443, type: 3}
+  - {fileID: 21300000, guid: 9bd2fc9ae505875408d563c825288897, type: 3}
+  - {fileID: 21300000, guid: 8ae6ac603e44efd45a7df861a59aa78e, type: 3}
+  - {fileID: 21300000, guid: fc9e56283409e00418a8ffe68752ae63, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: df78a9b3bd5ac924dbf54398618b4360, type: 3}
+  Tool: {fileID: 21300000, guid: e798d72a107a72d4f94b0982064f5427, type: 3}
+  Price: 300
+  BonusPercent: 10

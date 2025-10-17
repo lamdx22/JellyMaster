@@ -1,0 +1,17 @@
+PSD_anim.png
+size:1364,636
+filter:Linear,Linear
+pma:true
+button_1
+bounds:1084,387,244,277
+rotate:90
+button_2
+bounds:1084,141,244,277
+rotate:90
+fire
+bounds:1084,9,117,130
+fire1
+bounds:1203,33,86,106
+gas_stove
+bounds:2,2,1080,629
+offsets:1,1,1082,631

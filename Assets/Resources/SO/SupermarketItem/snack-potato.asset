@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: snack-potato
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 3
+  Steps:
+  - {fileID: 21300000, guid: d729e597626a3d8469192fbc04150e5e, type: 3}
+  - {fileID: 21300000, guid: aba1e39609eabf641878df36b9002142, type: 3}
+  - {fileID: 21300000, guid: fd23f95919d53ea49b5ad10345565ea1, type: 3}
+  - {fileID: 21300000, guid: 57e7b7b6ed5b86944abaf0cc6566a76a, type: 3}
+  - {fileID: 21300000, guid: 5f246381dfc79f04ca882101afd883b4, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: 6985b2920d0df91459a17c20dea5d990, type: 3}
+  Tool: {fileID: 0}
+  Price: 200
+  BonusPercent: 15

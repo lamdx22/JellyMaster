@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: onigiri-beef
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 4
+  Steps:
+  - {fileID: 21300000, guid: c56f39712ec263d4d8288ed559dd4e1c, type: 3}
+  - {fileID: 21300000, guid: ca6d6ec1bc1cbb54ba79ebf922075a75, type: 3}
+  - {fileID: 21300000, guid: c3bfe47f44076c74ebbc516757e999bd, type: 3}
+  - {fileID: 21300000, guid: 14784300ed66a7e4e99ea8c83d7c7dfe, type: 3}
+  - {fileID: 21300000, guid: 8844f2e627d8abe4bb92cbbb36ecbf25, type: 3}
+  SpoonfulOfFood: {fileID: 0}
+  Tool: {fileID: 0}
+  Price: 150
+  BonusPercent: 10

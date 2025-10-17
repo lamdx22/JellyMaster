@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: candy-lemon
+  m_EditorClassIdentifier: 
+  Emotion: 4
+  EatSound: 2
+  Steps:
+  - {fileID: 21300000, guid: 57f3d455751f5664d90504c6abbe0f95, type: 3}
+  - {fileID: 21300000, guid: f2684ef916ddb914497a2a3bcc5db325, type: 3}
+  - {fileID: 21300000, guid: 8766a91935106b34c98087683ebd6915, type: 3}
+  - {fileID: 21300000, guid: 433200683c2b28348bfe8abcec2021a9, type: 3}
+  - {fileID: 21300000, guid: b6ee078f950913e48a454b74a8465bff, type: 3}
+  - {fileID: 21300000, guid: c058148c2ffb67b4183ac41bff1adb1e, type: 3}
+  SpoonfulOfFood: {fileID: 0}
+  Tool: {fileID: 0}
+  Price: 200
+  BonusPercent: 10

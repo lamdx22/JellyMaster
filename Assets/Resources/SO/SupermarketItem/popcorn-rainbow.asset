@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: popcorn-rainbow
+  m_EditorClassIdentifier: 
+  Emotion: 2
+  EatSound: 3
+  Steps:
+  - {fileID: 21300000, guid: a9bf0993a2c209549b3e756c3e954ae7, type: 3}
+  - {fileID: 21300000, guid: 8a612b19406421143a2c8085457b4cc0, type: 3}
+  - {fileID: 21300000, guid: e62ab73f313159d47a64e3737e8fbc5d, type: 3}
+  - {fileID: 21300000, guid: 5f141a2dcef518b46ad65893815b4fb2, type: 3}
+  - {fileID: 21300000, guid: 737770f30ed68534289e231733d6f250, type: 3}
+  - {fileID: 21300000, guid: dbff3eb44a08c394fa85f4d2e65d0bb2, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: cd22bde3dbbc80841a2768bf9cb06f89, type: 3}
+  Tool: {fileID: 0}
+  Price: 500
+  BonusPercent: 20

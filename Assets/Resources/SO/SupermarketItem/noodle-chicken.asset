@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: noodle-chicken
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 1
+  Steps:
+  - {fileID: 21300000, guid: a75c5cccf90fe3c40834210bf18a30ba, type: 3}
+  - {fileID: 21300000, guid: 30b13a73e49ac014bad53dcde433be0f, type: 3}
+  - {fileID: 21300000, guid: 5fec249af01cfd84bb72d1d5eca122bd, type: 3}
+  - {fileID: 21300000, guid: 1e0ac671081ec964599e4a718d2e9c19, type: 3}
+  - {fileID: 21300000, guid: ab4a8dfdefa10ec41a642fff09437f19, type: 3}
+  - {fileID: 21300000, guid: 0f3548c989d33b740931927451871e64, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: 8c8f9d85a568c084daf2031581fe3402, type: 3}
+  Tool: {fileID: 21300000, guid: 3f4106383d1249b4aac51f764c294c20, type: 3}
+  Price: 300
+  BonusPercent: 15

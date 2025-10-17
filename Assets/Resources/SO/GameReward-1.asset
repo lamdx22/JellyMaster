@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95acc63702905a34aa7a991c033cac1e, type: 3}
+  m_Name: GameReward-1
+  m_EditorClassIdentifier: 
+  MakeJellyCoin: 200
+  ViewerRequestCoins: c80000002c010000f4010000
+  DonateCoins: f4010000bc020000e8030000
+  LiveSupermarketCoin: 200
+  ExpSubGamePlay: 6000
+  ExpGamePlay: 3000
+  ExpSupermarket: 1500
+  ExpPartimeJob: 1500
+  Day7SetId: 20

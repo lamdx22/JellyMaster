@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: popcorn-cheese
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 3
+  Steps:
+  - {fileID: 21300000, guid: 95b06ca21e1f2b44c8de755d48602466, type: 3}
+  - {fileID: 21300000, guid: 0cc1b9b04b8c7be4896e304f4fccd5f3, type: 3}
+  - {fileID: 21300000, guid: d49cf0e912a85794a8616ce98594c28f, type: 3}
+  - {fileID: 21300000, guid: 5eaa30bc798efe34b9d8397f813ff2a0, type: 3}
+  - {fileID: 21300000, guid: 417340bbf40757543ac5f6c37c901030, type: 3}
+  - {fileID: 21300000, guid: 9d7f7ef27e5058446899ac2e1a9c8b2b, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: dfb6d704e1cdaa64d835ddf50d152f82, type: 3}
+  Tool: {fileID: 0}
+  Price: 500
+  BonusPercent: 20

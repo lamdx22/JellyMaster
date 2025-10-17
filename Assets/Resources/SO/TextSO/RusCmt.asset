@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c92952475c933642b0622a42b2ab2f5, type: 3}
+  m_Name: RusCmt
+  m_EditorClassIdentifier: 
+  Texts:
+  - Oh mon dieu, ça a l'air tellement délicieux ! (emoji) (emoji)
+  - J'ai l'impression de manger avec toi !!!
+  - Peux-tu faire plus de vidéos ASMR ? (emoji)
+  - Quel est ton plat préféré ?
+  - Je vais te soutenir ! (emoji) (emoji) (emoji)
+  - Fais de ton mieux ! Je crois que tu vas tout manger !
+  - Je suis fan de toi depuis longtemps !
+  - Oh mon dieu, ce plat a l'air tellement délicieux !
+  - Ça a quel goût ? (emoji)
+  - Mlem mlem !!! (emoji) (emoji)
+  - Je te souhaite un bon repas ! (emoji)
+  - Nouvelles vues ! (emoji) (emoji)
+  - Tu manges trop ! (emoji)
+  - C'est tellement génial ! (emoji) (emoji)
+  - J'ai tellement faim ! (emoji)
+  - Ce plat a l'air tellement appétissant ! (emoji)
+  - Je rêve de ce plat depuis hier !
+  - L'angle de prise de vue est tellement beau !
+  - Le son est tellement croustillant ! (emoji)
+  - Le son est tellement agréable à l'oreille !
+  - J'en ai aussi envie ! (emoji) (emoji)
+  - Peux-tu faire plus de plats ? (emoji)
+  - Miam miam ! (emoji) (emoji) (emoji)
+  - LOL ><
+  - Waouh !!! (emoji) (emoji)
+  - C'est le paradis sur une assiette !
+  - Continue, tu gères !
+  - Tu es un super mangeur ! (emoji)
+  - J'adore te regarder manger ! (emoji)
+  - Peux-tu partager la recette ?
+  - Que devrais-je essayer ensuite ? (emoji)
+  - Soyons amis ! (emoji)
+  - Je suis nouveau ici, mais je suis déjà accro !
+  - Je suis tellement content d'avoir trouvé ta chaîne !
+  - Ça me donne tellement faim !
+  - Je pourrais manger ça tous les jours !
+  - C'est le paradis de la nourriture ! (emoji) (emoji)
+  - Je pourrais manger ça toute la journée, tous les jours !
+  - Je suis tellement jaloux de ton appétit !
+  - Mon estomac gronde ! (emoji) (emoji)
+  - C'est mon nouveau plat réconfortant préféré.
+  - Je vais avoir besoin d'une sieste après ça !
+  - Je suis en train de baver ! (emoji) (emoji)
+  - La façon dont tu manges est tellement ASMR !
+  - As-tu déjà essayé le mukbang ?
+  - Je crois que je suis en coma alimentaire ! (emoji)
+  - C'est le meilleur mukbang de tous les temps !
+  - Je vais commencer un régime demain... peut-être.
+  - Il faut que je trouve ce restaurant tout de suite !
+  - Tu me donnes faim !
+  - Je ne peux pas m'arrêter de regarder ! (emoji)
+  - J'adore la façon dont tu mâches ! (emoji)
+  - Commençons un défi culinaire ! (emoji)
+  - Quels autres plats devrais-je essayer ?
+  - Quel est l'ingrédient secret ?
+  - Je vais avoir besoin d'une assiette plus grande !
+  - Commençons un club culinaire ! (emoji)
+  - La musique de fond est tellement relaxante !
+  - C'est tellement visuellement attrayant ! (emoji)
+  - Le grésillement est tellement satisfaisant ! (emoji)
+  - Ça a le goût d'un rêve ! (emoji) (emoji)
+  - C'est tellement savoureux ! (emoji) (emoji) (emoji)
+  - Les épices sont parfaites ! (emoji)
+  - C'est le parfait équilibre entre sucré et salé.
+  - Je peux goûter ça à travers l'écran !
+  - Tu es la meilleure partie de ma journée !
+  - Allons tous manger ensemble un jour !
+  - J'espère que tu feras plus de mukbangs bientôt !
+  - Ça me rappelle mon enfance.
+  - Je n'ai jamais mangé quelque chose comme ça avant.
+  - C'est le plat parfait pour un jour de pluie !
+  - Je vais essayer de le faire moi-même !
+  - C'est mon nouveau plat réconfortant préféré !
+  - C'est une portion énorme ! (emoji)
+  - Comment tu finis tout ça ?
+  - Je ne pourrais jamais manger autant !
+  - Je suis impressionné ! (emoji) (emoji)
+  - Intéressant !!! (emoji)
+  - Comment tu manges aussi vite ?
+  - Je suis impressionné par ta vitesse de consommation !
+  - C'est beaucoup de nourriture ! (emoji) (emoji)
+  - Je ne pourrais jamais finir tout ça !
+  - Tu es une machine à manger ! (emoji)
+  - C'est la meilleure communauté mukbang de tous les temps !
+  - Devenons tous des critiques culinaires !
+  - Je suis tellement content d'avoir trouvé cette communauté !
+  - Merci de m'avoir fait rire !
+  - Tu es une inspiration ! (emoji)
+  - Créons un défi mukbang !
+  - Qui veut se joindre à moi pour une visite culinaire virtuelle ?
+  - Quel est ton souvenir préféré de mukbang ?
+  - Soutenons les parcours mukbang de chacun !
+  - J'adore cette communauté ! (emoji)
+  - Youpiiii !!! (emoji) (emoji)
+  - C'est le bonheur pur ! (emoji)
+  - Je suis tellement satisfait de te regarder manger !
+  - C'est ma nouvelle chaîne de nourriture préférée !
+  - Tes mukbangs sont tellement relaxants !
+  - C'est la meilleure façon de passer ma pause déjeuner !
+  - Nahhhhhh! ^^~

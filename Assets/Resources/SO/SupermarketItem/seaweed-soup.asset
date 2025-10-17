@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: seaweed-soup
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 4
+  Steps:
+  - {fileID: 21300000, guid: 0d8df9b200b236646a77ea81034df720, type: 3}
+  - {fileID: 21300000, guid: 6bb2ed9a34f4ebf40a311d5f2ed748c5, type: 3}
+  - {fileID: 21300000, guid: 53bfc67bb83e54b40b3b2808b5bceba8, type: 3}
+  - {fileID: 21300000, guid: 5ac2ac648ec43224ca412685925a791c, type: 3}
+  - {fileID: 21300000, guid: cd6fd35bd3f907046998f2fb7005f310, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: 8ef0b9528ce05c64a81cdd13c4f435e7, type: 3}
+  Tool: {fileID: 21300000, guid: e798d72a107a72d4f94b0982064f5427, type: 3}
+  Price: 300
+  BonusPercent: 10

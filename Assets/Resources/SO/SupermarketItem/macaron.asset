@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: macaron
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 4
+  Steps:
+  - {fileID: 21300000, guid: 8a8e39ceedf454b4a8b5cce298c198f7, type: 3}
+  - {fileID: 21300000, guid: 0c21161511441b44ba4b8cae5f595af6, type: 3}
+  - {fileID: 21300000, guid: 8754a8b0cb77a5f40b57346f30a30fce, type: 3}
+  - {fileID: 21300000, guid: 3cb7b0c2d3add9b489cece7072ea105a, type: 3}
+  - {fileID: 21300000, guid: 01ca583119a911f48b013244a8b38508, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: 1b2c6a4594c8aba4492329646c6b09b6, type: 3}
+  Tool: {fileID: 0}
+  Price: 0
+  BonusPercent: 10

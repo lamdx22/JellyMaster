@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c92952475c933642b0622a42b2ab2f5, type: 3}
+  m_Name: VieCmt
+  m_EditorClassIdentifier: 
+  Texts:
+  - Ôi trời, trông thật ngon miệng! (emoji) (emoji)
+  - Cảm giác như mình đang ăn cùng bạn vậy!!!
+  - Bạn có thể làm thêm video ASMR nữa không? (emoji)
+  - Bạn thích ăn món gì nhất?
+  - Mình sẽ cổ vũ bạn! (emoji) (emoji) (emoji)
+  - Cố gắng lên! Mình tin là bạn sẽ ăn hết thôi!
+  - Mình là fan của bạn từ lâu rồi!
+  - Ôi trời, món này trông thật ngon!
+  - Món này có vị như thế nào vậy? (emoji)
+  - Mlem mlem!!! (emoji) (emoji)
+  - Chúc bạn có một bữa ăn ngon! (emoji)
+  - Cảnh quay mới! (emoji) (emoji)
+  - Bạn ăn nhiều quá! (emoji)
+  - Tuyệt vời quá! (emoji) (emoji)
+  - Mình đói quá! (emoji)
+  - Món này trông thật hấp dẫn! (emoji)
+  - Mình đã thèm món này từ hôm qua rồi!
+  - Góc quay thật đẹp!
+  - Âm thanh giòn rụm quá! (emoji)
+  - Âm thanh nghe thật dễ chịu!
+  - Mình cũng thèm món đó! (emoji) (emoji)
+  - Bạn có thể làm thêm nhiều món nữa không? (emoji)
+  - Ngon ngon! (emoji) (emoji) (emoji)
+  - LOL ><
+  - Woww!!! (emoji) (emoji)
+  - Đây là thiên đường trên đĩa!
+  - Cố lên, bạn làm rất tốt!
+  - Bạn ăn giỏi quá! (emoji)
+  - Mình thích xem bạn ăn! (emoji)
+  - Bạn có thể chia sẻ công thức được không?
+  - Mình nên thử món gì tiếp theo? (emoji)
+  - Làm bạn nhé! (emoji)
+  - Mình mới ở đây, nhưng đã mê rồi!
+  - Mình thật vui vì tìm được kênh của bạn!
+  - Món này làm mình đói quá!
+  - Mình có thể ăn món này mỗi ngày!
+  - Đây là thiên đường ẩm thực! (emoji) (emoji)
+  - Mình có thể ăn món này suốt cả ngày, mỗi ngày!
+  - Mình ghen tị với sự thèm ăn của bạn!
+  - Dạ dày mình đang kêu réo! (emoji) (emoji)
+  - Đây là món ăn yêu thích mới của mình.
+  - Mình cần nghỉ ngơi sau khi ăn món này!
+  - Mình đang chảy nước miếng! (emoji) (emoji)
+  - Cách bạn ăn thật giống ASMR!
+  - Bạn đã thử mukbang bao giờ chưa?
+  - Mình nghĩ mình đang bị "food coma" rồi! (emoji)
+  - Đây là mukbang tuyệt vời nhất từ trước đến nay!
+  - Ngày mai mình sẽ bắt đầu ăn kiêng... có thể là vậy.
+  - Mình cần tìm nhà hàng này ngay lập tức!
+  - Bạn làm mình đói quá!
+  - Mình không thể ngừng xem! (emoji)
+  - Mình thích cách bạn nhai! (emoji)
+  - Chúng ta bắt đầu thử thách ăn uống đi! (emoji)
+  - Mình nên thử món gì nữa?
+  - Nguyên liệu bí mật là gì vậy?
+  - Mình cần một cái đĩa to hơn!
+  - Chúng ta bắt đầu một câu lạc bộ ẩm thực đi! (emoji)
+  - Nhạc nền thật thư giãn!
+  - Trông thật hấp dẫn về mặt hình ảnh! (emoji)
+  - Âm thanh nướng sôi thật đã tai! (emoji)
+  - Món này ngon như mơ! (emoji) (emoji)
+  - Ngon cực luôn! (emoji) (emoji) (emoji)
+  - Gia vị hoàn hảo! (emoji)
+  - Đây là sự kết hợp hoàn hảo giữa ngọt và mặn.
+  - Mình có thể cảm nhận được món này qua màn hình!
+  - Bạn là phần tuyệt vời nhất trong ngày của mình!
+  - Chúng ta hãy cùng nhau ăn một ngày nào đó nhé!
+  - Mình hy vọng bạn sẽ làm thêm nhiều video mukbang nữa!
+  - Món này làm mình nhớ đến tuổi thơ.
+  - Mình chưa bao giờ ăn món nào như thế này trước đây.
+  - Đây là món ăn tuyệt vời cho một ngày mưa!
+  - Mình sẽ thử làm món này ngay!
+  - Đây là món ăn comfort food yêu thích mới của mình!
+  - Phần ăn to thế! (emoji)
+  - Làm sao bạn ăn hết tất cả vậy?
+  - Mình chẳng thể ăn nhiều như vậy!
+  - Mình thật sự ấn tượng! (emoji) (emoji)
+  - Thú vị ghê!!! (emoji)
+  - Bạn ăn nhanh thế nào vậy?
+  - Mình ấn tượng với tốc độ ăn của bạn!
+  - Cái đĩa nhiều món quá! (emoji) (emoji)
+  - Mình không thể ăn hết nhiều như vậy!
+  - Bạn là một "máy ăn" thật sự! (emoji)
+  - Đây là cộng đồng mukbang tuyệt vời nhất!
+  - Cùng nhau trở thành các nhà phê bình ẩm thực nhé!
+  - Mình thật vui khi tìm thấy cộng đồng này!
+  - Cảm ơn bạn đã làm mình cười!
+  - Bạn là nguồn cảm hứng! (emoji)
+  - Chúng ta hãy tạo thử thách mukbang đi!
+  - Ai muốn tham gia chuyến du lịch ẩm thực ảo với mình không?
+  - Kỷ niệm mukbang yêu thích của bạn là gì?
+  - Chúng ta hãy hỗ trợ nhau trong hành trình mukbang nhé!
+  - Mình yêu cộng đồng này! (emoji)
+  - Yayyyy!!! (emoji) (emoji)
+  - Đây là niềm vui tuyệt vời! (emoji)
+  - Mình rất hài lòng khi xem bạn ăn!
+  - Đây là kênh ẩm thực yêu thích mới của mình!
+  - Mukbang của bạn thật thư giãn!
+  - Đây là cách tuyệt vời để tận hưởng giờ nghỉ trưa!
+  - Nahhhhhh! ^^~

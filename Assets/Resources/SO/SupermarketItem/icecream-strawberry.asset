@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: icecream-strawberry
+  m_EditorClassIdentifier: 
+  Emotion: 5
+  EatSound: 7
+  Steps:
+  - {fileID: 21300000, guid: edc83ed86ca648d42afe31f4d54f26a2, type: 3}
+  - {fileID: 21300000, guid: 7b5a5ec2fa399ad449f466ef85051c49, type: 3}
+  - {fileID: 21300000, guid: 0844054113ea94d48949786c254e9b12, type: 3}
+  - {fileID: 21300000, guid: 217b9c0d86e488f4dabdb711d7d7f0b3, type: 3}
+  - {fileID: 21300000, guid: f5c0e7a3960b5b94f819acaba6b5013b, type: 3}
+  SpoonfulOfFood: {fileID: 0}
+  Tool: {fileID: 0}
+  Price: 200
+  BonusPercent: 15

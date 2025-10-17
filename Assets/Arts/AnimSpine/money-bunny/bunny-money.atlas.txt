@@ -1,0 +1,27 @@
+bunny-money.png
+size:396,524
+filter:Linear,Linear
+pma:true
+Layer 1
+bounds:234,248,77,73
+body
+bounds:234,323,199,160
+rotate:90
+coin-back
+bounds:2,120,315,121
+coin-front
+bounds:2,3,124,115
+eyeglasses
+bounds:319,106,176,55
+rotate:90
+head
+bounds:2,243,279,230
+rotate:90
+l-hand
+bounds:128,16,103,102
+light
+bounds:338,55,42,49
+mouth
+bounds:313,284,67,37
+r-hand
+bounds:233,2,103,102

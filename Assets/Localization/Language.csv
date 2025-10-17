@@ -1,0 +1,85 @@
+Key,English,Korean,Vietnamese,Chinese,France,Russia
+H.startlive,Start Live,라이브 시작,Bắt đầu phát trực tiếp,开始直播,Démarrer en direct,c
+H.decor,Decor,장식,Trang trí,装饰,Décor,Декор
+H.supermarket,Supermarket,슈퍼마켓,Siêu thị,超市,Supermarché,Супермаркет
+Parttimejob,Part-time,아르바이트,Việc làm thêm,兼职工作,Temps partiel,Частичная занятость
+Dailylogin,Daily Login,일일 로그인,Đăng nhập hàng ngày,每日登录,Connexion quotidienne,Ежедневный вход
+Shop,Shop,상점,Cửa hàng,商店,Boutique,Магазин
+ADS,ADS,광고,Quảng cáo,广告,Annonces,Реклама
+Level,Level,레벨,Cấp độ, 等级,Niveau,Уровень
+L.makejelly,Make Jelly,젤리 만들기,Làm thạch,制作果冻,Faire de la gelée,Приготовить желе
+Day,Day,날,Ngày,天,Jour,День
+L.welcome,Welcome!,환영합니다!,Chào mừng!, 欢迎！,Bienvenue !,Добро пожаловать!
+L.request,Viewer Request,시청자 요청,Yêu cầu từ người xem,观众请求,Demande des spectateurs,Запрос зрителей
+L.reward,Reward,보상,Phần thưởng, 奖励,Récompense,Награда
+L.sendchat,Send a chat to the subcriber!,구독자에게 채팅 보내기!,Gửi tin nhắn tới người xem,向订阅者发送聊天！,Envoyer un message au abonné !,Отправить сообщение подписчику!
+L.gift,I have a gift,선물이 있어요,Tôi có món quà cho bạn,我有一个礼物,J'ai un cadeau,У меня есть подарок
+L.complete,Complete,완료,Hoàn thành,完成,Compléter,Завершить
+L.mission,Mission Complete,미션 완료,Nhiệm vụ hoàn thành,任务完成,Mission terminée,Миссия выполнена
+C.perfect,Perfect!,완벽해요!,Hoàn hảo!, 完美！,Parfait !,Отлично!
+level,Level,레벨,Cấp độ,等级,Niveau,Уровень
+unlock,New item unlock!!,새로운 아이템 해제!!,Mở khóa vật phẩm mới!!, 解锁新物品！！,Nouvel objet débloqué !!,Новый предмет разблокирован!!
+next,Next,다음,Tiếp theo,下一个,Suivant,Далее
+I.icecream,Make Ice-cream,아이스크림 만들기,Làm kem,制作冰淇淋,Faire de la glace,Приготовить мороженое
+I.play,Play,플레이,Chơi,开始,Jouer,Играть
+I.skip,Skip this time,이번에는 건너뛰기,Bỏ qua lần này, 跳过这次,Passer cette fois,Пропустить на этот раз
+D.equipping,Equipping,장착 중,Trang bị,装备中,Équiper,Экипировка
+D.owned,Owned,소유 중,Đã sở hữu, 已拥有,Possédé,Владею
+D.adopting,Adopting,입양 중,Nhận nuôi, 收养中,Adoption,Усыновление
+D.adopted,Adopted,입양됨,Đã nhận nuôi, 已收养,Adopté,Усыновлен
+D.cert,Adoption Certificate,입양 증명서,Giấy chứng nhận nhận nuôi, 收养证书,Certificat d'adoption,Сертификат усыновления
+D.date,Adoption Date,입양 날짜,Ngày nhận nuôi,收养日期,Date d'adoption,Дата усыновления
+D.guardian,Guardian,보호자,Người giám hộ, 监护人,Gardien,Опекун
+D.confirm,Confirm,확인,Xác nhận,确认,Confirmer,Подтвердить
+D.purchase,Would you like to purchase <name_item>,<name_item>을 구매하시겠습니까?,Bạn có muốn mua <name_item> không?, 您要购买 <name_item> 吗？,Souhaitez-vous acheter <name_item>,Хотите купить <name_item>?
+D.pet,Do you want to adopt <name_pet>,<name_pet>을 입양하시겠습니까?,Bạn có muốn nhận nuôi <name_pet> không?,您要收养 <name_pet> 吗？,Voulez-vous adopter <name_pet>,Хотите усыновить <name_pet>?
+G.gacha,Gacha Spin,가챠 뽑기,Quay gacha,扭蛋抽奖,Tour de Gacha,Вращение Gacha
+G.spin,Spin,뽑기,Quay,抽奖,Tourner,Вращать
+P.congratulation,Congratulation!,축하합니다!,Chúc mừng!,恭喜！,Félicitations !,Поздравляем!
+claim,Claim,수령하기,Nhận, 领取,Réclamer,Получить
+J.howtoplay,How to play,플레이 방법,Cách chơi,如何玩,Comment jouer,Как играть
+J.rule,Make right order for your customer. Pay attention on time,고객의 주문을 정확히 만드세요. 시간을 주의하세요,Hãy làm đúng đơn hàng cho khách. Chú ý thời gian, 为您的顾客准备正确的订单。注意时间,Faites la bonne commande pour votre client. Faites attention au temps.,Сделайте правильный заказ для вашего клиента. Обратите внимание на время.
+J.done,Well done!!,잘했어요!!,Làm tốt lắm!!,做得好！！,Bien joué !!,Молодец!!
+coin,Coin,코인,Xu, 硬币,Pièce,Монета
+claimed,Claimed,수령됨,Đã nhận, 已领取,Réclamé,Получено
+P.ohno,Oh no!!,오 안돼!!,Ôi không!!, 哎呀！！,Oh non !!,О нет!!
+P.morecoin,More coin in shop!!,상점에서 코인을 더 구하세요!!,Có thêm xu trong cửa hàng!!, 商店有更多硬币！！,Plus de pièces dans la boutique !!,Больше монет в магазине!!
+P.money,Not enough money?,돈이 부족합니다?,Không đủ tiền ư?,钱不够?,Pas assez d'argent?,Недостаточно денег?
+P.removeads-1,Remove interstital and banner ads with only,전면 광고와 배너 광고를 단지로 제거하기,Xóa quảng cáo toàn màn hình và quảng cáo banner chỉ với,仅移除插页广告和横幅广告,Supprimer les annonces interstitielles et les bannières avec seulement,Удалить межстраничные и баннерные объявления всего за
+P.rate,Do you want to support Jiji? Rate us,지지를 지원하시겠습니까? 평점을 남겨주세요,Bạn có muốn ủng hộ Jiji không? Đánh giá chúng tôi, 您想支持Jiji吗？请为我们评分,Voulez-vous soutenir Jiji ? Évaluez-nous,Хотите поддержать Jiji? Оцените нас
+P.rateus,Rate us,평점 남기기,Đánh giá chúng tôi,为我们评分,Évaluez-nous,Оцените нас
+P.nexttime,Next time,다음에,Lần sau, 下次,La prochaine fois,В следующий раз
+P.ads,Tired of ads?,광고가 지겹나요?,Chán nản với quảng cáo?,厌倦广告了吗？,Fatigué des annonces ?,Устали от рекламы?
+P.removeads,Remove ads with only,광고를 제거하려면,Xóa quảng cáo chỉ với,只需,Supprimer les annonces avec seulement,Удалите рекламу всего за
+N.profile,Profile,프로필,Thông tin ,个人资料,Profile,Профиль
+N.sound,Sound,소리,Âm thanh,声音,Son,Звук
+N.music,Music,음악,Nhạc,音乐,Musique,Музыка
+N.vibrate,Vibrate,진동,Rung, 震动,Vibration,Вибрация
+N.language,Language,언어,Ngôn ngữ,语言,Langue,Язык
+S.startpack,Starter Pack Sale,스타터 팩 세일,Giảm giá gói khởi đầu,新手包促销,Vente de pack de démarrage,Распродажа стартового пакета
+S.vip,VIP,VIP,VIP,VIP,VIP,VIP
+S.sale,Sale,세일,Giảm giá, 促销,Vente,Распродажа
+S.bestofffer,Best offer,최고의 제안,Ưu đãi tốt nhất, 最佳优惠,Meilleure offre,Лучшая цена
+S.set,Special Set,특별 세트,Bộ đặc biệt, 特别套装,Ensemble spécial,Специальный набор
+S.pet,Special Pet,특별한 애완동물,Thú cưng đặc biệt,特别宠物,Animal de compagnie spécial,Специальное животное
+S.removeads,Remove Ads  ,광고 제거,Xóa quảng cáo, 移除广告,Supprimer les annonces,Удалить рекламу
+S.removeadsonly,Remove Ads only,광고만 제거하기,Chỉ xóa quảng cáo, 仅移除广告,Supprimer uniquement les annonces,Удалить только рекламу
+S.specialofffer,Special Offer!!,특별 제안!!,Ưu đãi đặc biệt!!,特别优惠！！,Offre spéciale !!,Специальное предложение!!
+S.nothanks ,"No, thanks","아니요, 괜찮습니다","Không, cảm ơn", 不，谢谢,"Non, merci","Нет, спасибо"
+P.parttime,Go to Part - time!!,아르바이트로 가기!!,Đi làm thêm!!,去兼职！！,Aller à temps partiel !!,Перейти к частичной занятости!!
+P.gonow,Go now,지금 가기,Đi ngay,立即前往,Allez maintenant,Идти сейчас
+P.home,Home,홈,Trang chủ,首页,Accueil,Главная
+P.gospmk,Go to Supermarket!,슈퍼마켓으로 가기!,Đi đến siêu thị!,去超市！,Aller au supermarché !,Перейти в супермаркет!
+Su.open,Tap to open,탭하여 열기,Chạm để mở,点击打开,Appuyez pour ouvrir,"Нажмите, чтобы открыть"
+live,Live,라이브,Trực tiếp,直播,En direct,Прямой эфир
+Su.total,Total,총,Tổng,总计,Total,Всего
+Su.live,"Live: Eating at Supermaket, join me!!","라이브: 슈퍼마켓에서 먹방, 함께 해요!!","Trực tiếp: Ăn uống tại siêu thị, tham gia cùng tôi!!",直播: 在超市吃饭，加入我吧!!,"En direct : Manger au supermarché, rejoignez-moi !!","В прямом эфире: Еда в супермаркете, присоединяйтесь ко мне!!"
+Su.end,End Livestream!!,라이브 종료!!,Kết thúc phát trực tiếp!!,结束直播！！,Terminer la diffusion en direct !!,Завершить прямую трансляцию!!
+Su.scan,Scan here!,여기를 스캔하세요!,Quét tại đây!,在这里扫描！,Scannez ici !,Отсканируйте здесь!
+Su.bill,Bill,계산서,Hóa đơn,账单,Facture,Счет
+Su.thankyou,Thank you!!,감사합니다!!,Cảm ơn bạn!!,谢谢！！,Merci !!,Спасибо!!
+D.equip ,Equip ,장착하다,Trang bị,装备,Équiper,Снаряжать
+P.quit,Are you sure to quit? Your progress will be lost,정말로 나가시겠습니까? 진행 상황이 손실됩니다,Bạn có chắc chắn muốn thoát không? Tiến trình của bạn sẽ bị mất,你确定要退出吗？你的进度将会丢失,Êtes-vous sûr de vouloir quitter ? Vos progrès seront perdus,"Вы уверены, что хотите выйти? Ваш прогресс будет потерян"
+H.unlock,Reach level (1) to unlock (2),레벨 (1) 에 도달하여 (2) 를 잠금 해제하세요,Đạt cấp (1) để mở khóa (2),达到(1)级以解锁(2),Atteignez le niveau (1) pour débloquer (2),"Достигните уровня (1), чтобы разблокировать (2)"
+P.only,Only,만,Chỉ  ,仅限,Seulement,Только
+J.start,Start,시작,Bắt đầu,开始,Démarrer,Начать

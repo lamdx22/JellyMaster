@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: choco-dubai
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 2
+  Steps:
+  - {fileID: 21300000, guid: 7ddb0dd146c076a4dac2e719b4bb0654, type: 3}
+  - {fileID: 21300000, guid: 3ab897321f8487d4c9a05064606b51b0, type: 3}
+  - {fileID: 21300000, guid: d8e82d6171f0d0649862301e68c25c05, type: 3}
+  - {fileID: 21300000, guid: 36e19a1e59d63904290d261710eac51f, type: 3}
+  - {fileID: 21300000, guid: 08d15910d7da2674d8bae036921410e1, type: 3}
+  - {fileID: 21300000, guid: b82b18a1266827e45887120c91b572bc, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: e1f0accb265703a41a3ca794be7a5eef, type: 3}
+  Tool: {fileID: 0}
+  Price: 400
+  BonusPercent: 20

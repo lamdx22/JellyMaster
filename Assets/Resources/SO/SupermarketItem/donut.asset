@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: donut
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 4
+  Steps:
+  - {fileID: 21300000, guid: 67467ae30ff97ce45a8a1064412e6d7a, type: 3}
+  - {fileID: 21300000, guid: 128ef77ba45e3124fb38620eccc60969, type: 3}
+  - {fileID: 21300000, guid: b7ce8bc5c570b0642b3040334b7c0cf9, type: 3}
+  - {fileID: 21300000, guid: 135f4528c86bdf640a7113ae00c2d27d, type: 3}
+  - {fileID: 21300000, guid: 150e9c768a11b2b42b80a61d0bf7eee9, type: 3}
+  SpoonfulOfFood: {fileID: 0}
+  Tool: {fileID: 0}
+  Price: 200
+  BonusPercent: 20

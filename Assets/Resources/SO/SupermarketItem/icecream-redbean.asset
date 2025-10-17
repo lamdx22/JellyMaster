@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: icecream-redbean
+  m_EditorClassIdentifier: 
+  Emotion: 5
+  EatSound: 7
+  Steps:
+  - {fileID: 21300000, guid: b0553d9a9b75c964cbcb919b6d161081, type: 3}
+  - {fileID: 21300000, guid: 949a8f14125f7494f917ba941971137b, type: 3}
+  - {fileID: 21300000, guid: d3e7dc93f77207b4fb1e138930d8952f, type: 3}
+  - {fileID: 21300000, guid: f7aa9de378c3ce74682e15d9bd44e1f7, type: 3}
+  SpoonfulOfFood: {fileID: 0}
+  Tool: {fileID: 0}
+  Price: 300
+  BonusPercent: 15

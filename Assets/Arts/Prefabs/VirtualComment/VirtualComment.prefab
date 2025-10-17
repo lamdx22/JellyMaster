@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1403765429901954008
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9128560229235579067}
+  - component: {fileID: 288439992797166774}
+  m_Layer: 5
+  m_Name: VirtualComment
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &9128560229235579067
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1403765429901954008}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 144, y: 595}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &288439992797166774
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1403765429901954008}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f31d5797e3510b48b15d0d73d16b861, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _commentPrefab: {fileID: 1425185400117584717, guid: 85d1e449608bef74fab98a4bbab9d367, type: 3}
+  _delayComment: 1.5
+  _sound: {fileID: 8300000, guid: 197ea2fb0bb26e24aa41c968e2f1b1d1, type: 3}
+  _commentDatas:
+    _serializedList:
+    - Key: Chinese
+      Value: {fileID: 11400000, guid: 0e634739bf2d39749b6f0b44413e0aa5, type: 2}
+    - Key: Vietnamese
+      Value: {fileID: 11400000, guid: ff4046a02cd9b2f488632cac9da67ba2, type: 2}
+    - Key: English
+      Value: {fileID: 11400000, guid: a2e219792fdcbba48b891ab6cf76da59, type: 2}
+    - Key: Korean
+      Value: {fileID: 11400000, guid: 79066a947baac2944b89b8d776626bab, type: 2}
+    - Key: Russia
+      Value: {fileID: 11400000, guid: 9b9a24bfdad16014aa26ae9cee17043b, type: 2}
+    - Key: France
+      Value: {fileID: 11400000, guid: 452469c7d1a0c154699ec73c8de82f20, type: 2}
+  _botNameData: {fileID: 11400000, guid: a2e219792fdcbba48b891ab6cf76da59, type: 2}
+  _botAvatarts:
+  - {fileID: 21300000, guid: 95fe890015458894f903b530b57d812e, type: 3}
+  - {fileID: 21300000, guid: 36ba4f25416c5a440be450eeb828ce9c, type: 3}
+  - {fileID: 21300000, guid: 5ff212169cf0bed41965b6f241da752a, type: 3}
+  - {fileID: 21300000, guid: 88b36bd86e16ac241ba260b17c8cd33f, type: 3}
+  - {fileID: 21300000, guid: 3bce225522127624fb875f48612773a4, type: 3}
+  - {fileID: 21300000, guid: c998193bbe86e164eb9bc87095f53407, type: 3}
+  - {fileID: 21300000, guid: a50823ac733c6964e9722cbafa6688b9, type: 3}
+  - {fileID: 21300000, guid: 15b7de02e133b4b4e8c2969378463b2d, type: 3}
+  - {fileID: 21300000, guid: 64ff1452311443749b271693626b325f, type: 3}
+  - {fileID: 21300000, guid: b28973710d632d64988dd0bd9d802d90, type: 3}
+  - {fileID: 21300000, guid: 96ee622a3948abb439ae36466a511a8f, type: 3}
+  - {fileID: 21300000, guid: 199e595b6e163904b95171a8cce475a4, type: 3}
+  - {fileID: 21300000, guid: c00f2512035e39d4786bbf954f21af1e, type: 3}
+  - {fileID: 21300000, guid: 531c0832005e9bb45bf8e2b4781a3f90, type: 3}
+  - {fileID: 21300000, guid: 1724f207522d1b14f9860167519b4162, type: 3}
+  - {fileID: 21300000, guid: bc47b843c2697f8459b73e10462c17e2, type: 3}
+  _delayEffect: 0.7
+  _spacing: 10
+  _maxShow: 4
+  _easeMove: 21

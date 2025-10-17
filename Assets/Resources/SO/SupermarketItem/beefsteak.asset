@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: beefsteak
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 4
+  Steps:
+  - {fileID: 21300000, guid: 8ef930c281115574d982304311b2a8dc, type: 3}
+  - {fileID: 21300000, guid: fb43462363c5bf7488f7326f79fdb2b6, type: 3}
+  - {fileID: 21300000, guid: 7713b27317addec409be064d10a799e1, type: 3}
+  - {fileID: 21300000, guid: faaf3ef8a68cf074e906a58b6a4452d9, type: 3}
+  - {fileID: 21300000, guid: 8fc6c13f882d35747b75cdda98b93c59, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: 335af463b839ca94bbf95c40277935fa, type: 3}
+  Tool: {fileID: 0}
+  Price: 1000
+  BonusPercent: 30

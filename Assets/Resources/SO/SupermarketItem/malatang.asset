@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: malatang
+  m_EditorClassIdentifier: 
+  Emotion: 1
+  EatSound: 4
+  Steps:
+  - {fileID: 21300000, guid: accfd3ff94988474eb00431b1334613e, type: 3}
+  - {fileID: 21300000, guid: 9c64c5189892e3749a9e272d748b26e2, type: 3}
+  - {fileID: 21300000, guid: 8ab17e744cc42bc4282657a3f08ee773, type: 3}
+  - {fileID: 21300000, guid: 7f5cabf52fba0e547b5f308a670ceada, type: 3}
+  - {fileID: 21300000, guid: 66fe910c4bbb782438bfc64c69f957cb, type: 3}
+  - {fileID: 21300000, guid: d371009c407282142a16d77e11283b7d, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: 875860fdb0b0d9a43a1f44cbde1af59c, type: 3}
+  Tool: {fileID: 21300000, guid: e798d72a107a72d4f94b0982064f5427, type: 3}
+  Price: 1000
+  BonusPercent: 30

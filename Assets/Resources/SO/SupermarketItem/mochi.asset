@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: mochi
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 4
+  Steps:
+  - {fileID: 21300000, guid: 014148cfffe8d004bb6ed1e02ce38c17, type: 3}
+  - {fileID: 21300000, guid: adc6e0eb2efd1594fa2d3fcf9dfea3de, type: 3}
+  - {fileID: 21300000, guid: 7261f2fff0dc7ae4aab3e659041f559a, type: 3}
+  - {fileID: 21300000, guid: 01903304fcb122a4db988604a50148e9, type: 3}
+  - {fileID: 21300000, guid: 1c92a911adb230344821704d93c5ba7a, type: 3}
+  - {fileID: 21300000, guid: 296bad22977a4d44b81e69a7f99e6d39, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: 525a889858803d244a9d833c4313f63b, type: 3}
+  Tool: {fileID: 0}
+  Price: 0
+  BonusPercent: 15

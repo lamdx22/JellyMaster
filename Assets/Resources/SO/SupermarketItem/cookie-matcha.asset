@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: cookie-matcha
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 6
+  Steps:
+  - {fileID: 21300000, guid: d7d58f2e33a67d643ad2bf73132cda61, type: 3}
+  - {fileID: 21300000, guid: 56015b799bccc7b4aaf8932a224bcf4a, type: 3}
+  - {fileID: 21300000, guid: b30ea873e545988489c3799d83899ca6, type: 3}
+  - {fileID: 21300000, guid: 81b2263119bf02446ace4db12b1cb3f2, type: 3}
+  - {fileID: 21300000, guid: 7fd970661eca6d64bb0b0af1c6c6d0de, type: 3}
+  - {fileID: 21300000, guid: d807f0dc852ad38448e2a4e806d46e52, type: 3}
+  - {fileID: 21300000, guid: 2ad689314584ebd4d8eb42f7c38f8fb6, type: 3}
+  - {fileID: 21300000, guid: db254bcfdad63cc4daf724db258b0827, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: 82be9ba510ee738479303c65f4cb524b, type: 3}
+  Tool: {fileID: 0}
+  Price: 500
+  BonusPercent: 20

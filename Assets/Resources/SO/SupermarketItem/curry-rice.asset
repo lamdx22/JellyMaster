@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: curry-rice
+  m_EditorClassIdentifier: 
+  Emotion: 3
+  EatSound: 4
+  Steps:
+  - {fileID: 21300000, guid: 043f0239287300c439fd7ede002b4a77, type: 3}
+  - {fileID: 21300000, guid: 8864cc46800b34e479f9b98bbb435320, type: 3}
+  - {fileID: 21300000, guid: 45d9775d5e180ce40a2df8da85ef34fa, type: 3}
+  - {fileID: 21300000, guid: 86191e9ef1c7b7447803f78c1c2bae7b, type: 3}
+  - {fileID: 21300000, guid: cd6b6ff24229b2043874e30388e3de74, type: 3}
+  - {fileID: 21300000, guid: dce60f9f643a8d641a154b8ffbd66c90, type: 3}
+  - {fileID: 21300000, guid: 6bab90b6822076c4994ad813ebaed2ff, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: 5725c1c7307dc3e49bb62c2f16b49d3f, type: 3}
+  Tool: {fileID: 21300000, guid: 1c991ca2311351044ad19c65f1e829de, type: 3}
+  Price: 500
+  BonusPercent: 15

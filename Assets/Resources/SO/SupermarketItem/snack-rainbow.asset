@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de9e83222aeacba46879bebe3eeef2bc, type: 3}
+  m_Name: snack-rainbow
+  m_EditorClassIdentifier: 
+  Emotion: 2
+  EatSound: 3
+  Steps:
+  - {fileID: 21300000, guid: ffdb1c31b82b0a1428ad963033122c04, type: 3}
+  - {fileID: 21300000, guid: 288e574ac0e7dbb4e9226fa46dc0fa6c, type: 3}
+  - {fileID: 21300000, guid: 9b01df3f4905fe14a8b8220e28b2f1cd, type: 3}
+  - {fileID: 21300000, guid: 5eff7835d459d18408ffe9c74bc56f40, type: 3}
+  - {fileID: 21300000, guid: e4a88bf5e2147154dabc3fcdd2a4807c, type: 3}
+  SpoonfulOfFood: {fileID: 21300000, guid: 56c94d52a664e2946a57959ac26662c3, type: 3}
+  Tool: {fileID: 0}
+  Price: 200
+  BonusPercent: 15

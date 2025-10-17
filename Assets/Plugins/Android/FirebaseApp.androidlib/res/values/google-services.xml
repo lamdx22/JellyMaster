@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id">
+  <string name="gcm_defaultSenderId" translatable="false">635560489690</string>
+  <string name="google_storage_bucket" translatable="false">pm-cp-jelly-master-mukbang-asr.appspot.com</string>
+  <string name="project_id" translatable="false">pm-cp-jelly-master-mukbang-asr</string>
+  <string name="google_api_key" translatable="false">AIzaSyA0DbcOahNCeo6HtIY1xLo88mI0ToK7CpY</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyA0DbcOahNCeo6HtIY1xLo88mI0ToK7CpY</string>
+  <string name="google_app_id" translatable="false">1:635560489690:android:407472360c3723118cabe3</string>
+</resources>

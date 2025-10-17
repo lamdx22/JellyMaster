@@ -1,0 +1,17 @@
+gachapon.png
+size:1308,1508
+filter:Linear,Linear
+pma:true
+light_frame_1
+bounds:685,798,706,621
+rotate:90
+light_frame_2
+bounds:2,2,737,657
+machine
+bounds:2,661,681,843
+point
+bounds:930,136,105,138
+spinner
+bounds:741,276,556,520
+star
+bounds:741,81,187,193
